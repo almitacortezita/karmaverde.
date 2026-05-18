@@ -1,0 +1,8 @@
+#map {
+  height: 500px;
+  width: 100%;
+  max-width: 720px; /* Igual al max-width de tu panel verde */
+  margin-top: 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
